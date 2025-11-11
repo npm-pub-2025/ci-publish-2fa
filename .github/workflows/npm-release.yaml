@@ -1,0 +1,14 @@
+name: Publish package
+on:
+  release:
+    types: [created]
+
+permissions:
+  id-token: write
+  contents: read
+
+jobs:
+  publish:
+    uses: npm-pub-2025/ci-publish-2fa/.github/workflows/publish.yaml@main
+    secrets:
+      NPM_PUBLISH: ${{ secrets.NPM_PUBLISH }} 

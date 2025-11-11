@@ -1,0 +1,22 @@
+{
+  "name": "@sheplu/reusable-publish",
+  "version": "1.0.0",
+  "description": "test project for reusable workflows",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo testing",
+    "lint": "echo linting"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/not-organisation/my-project.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/not-organisation/my-project/issues"
+  },
+  "homepage": "https://github.com/not-organisation/my-project#readme"
+}
